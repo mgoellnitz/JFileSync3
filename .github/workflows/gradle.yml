@@ -1,5 +1,5 @@
 #
-# Copyright 2022-2024 Martin Goellnitz
+# Copyright 2022-2026 Martin Goellnitz
 #
 # This program is free software: you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -20,6 +20,7 @@ on:
   push:
     branches:
     - master
+    tags:
     - 3.*
   pull_request:
     branches: [ master ]
@@ -32,7 +33,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Check and Set Release Version
         run: |
